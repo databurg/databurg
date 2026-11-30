@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here.
 
+## 0.3.3
+
+### Security
+
+- **rustls 0.23.46** (CVE-2026-123609, with CVE-2026-123611 and CVE-2026-123613):
+  the workspace now requires the patched release. No functional change; client
+  and server stay wire-compatible with 0.3.2.
+
 ## 0.3.2
 
 **Upgrade from 0.0.x directly to this release. Do not deploy 0.3.0.**
